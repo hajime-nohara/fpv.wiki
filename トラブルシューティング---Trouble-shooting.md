@@ -6,5 +6,5 @@
 # config: manufacturer_id: DIAT, board_name: FURYF4OSD, version: acd41165, date: 2021-04-27T20:17:19Z
 ```
 ### 現象
-このファームのバージョンで、CLI タブで、`feature LED_STRIP`を実行して LED_STRIP を有効にするとモーター4が回らなくなる。
+CLI タブで、`feature LED_STRIP`を実行して LED_STRIP を有効にするとモーター4が回らなくなる。
 This firmware version is something wrong, if you exec command `feature LED_STRIP` in CLI for enable LED_STRIP, motor4 will not work...
