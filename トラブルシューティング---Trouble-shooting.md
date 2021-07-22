@@ -1,5 +1,5 @@
 # モーターが回らない / motor dose not work
-## MAMBA F405 MK2 が原因 / Because of MAMBA F405 MK2
+## FC MAMBA F405 MK2 が原因 / Because of MAMBA F405 MK2 FC
 ```
 # version
 # Betaflight / STM32F405 (S405) 4.2.9 Apr 27 2021 / 19:33:01 (e097f4ab7) MSP API: 1.43
