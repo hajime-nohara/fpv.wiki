@@ -1,2 +1,2 @@
-# source の確認
-`resource list`
+# resource の確認
+`resource`
