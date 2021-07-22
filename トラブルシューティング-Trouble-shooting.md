@@ -7,4 +7,4 @@
 ```
 ### 現象 - Details
 CLI タブで、`feature LED_STRIP` を実行して LED_STRIP を有効にするとモーター4が回らなくなる。LED_STRIP を無効にしましょう。Disabledにするコマンド: `feature -LED_STRIP`  
-This firmware version is something wrong, if you exec command `feature LED_STRIP` in CLI for enable LED_STRIP, motor4 will not work. Exec 'feature -LED_STRIP' to disable LED_STRIP.
+This firmware version is something wrong, if you exec command `feature LED_STRIP` in CLI for enable LED_STRIP, motor4 will not work. Exec `feature -LED_STRIP` to disable LED_STRIP.
