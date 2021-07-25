@@ -8,3 +8,18 @@
 ### 現象 - Details
 CLI タブで、`feature LED_STRIP` を実行して LED_STRIP を有効にするとモーター4が回らなくなる。LED_STRIP を無効にしましょう。Disabledにするコマンド: `feature -LED_STRIP`  
 This firmware version is something wrong, if you exec command `feature LED_STRIP` in CLI for enable LED_STRIP, motor4 will not work. Exec `feature -LED_STRIP` to disable LED_STRIP.
+
+## ケーブル断線が原因 - Because of disconnection
+### 現象 - Details
+- ESCの起動音はなる
+- スロットル入れると少し回って止まるを繰り返す
+- スロットルを入れていても完全に止まってESCの起動音がなる  
+  
+_この一連挙の動が起きた場合、モーターケーブルの3本中のいずれかが断線してモーターに十分な電力供給できていない可能性あります。_
+
+- ESC sounds boot signal
+- motor little move and stop again again
+- motor stop completely even if you throttle up  
+  
+_If this series of movements occurs, it is possible that one of the three motor cables is broken and the motor is not being supplied with sufficient power._
+
