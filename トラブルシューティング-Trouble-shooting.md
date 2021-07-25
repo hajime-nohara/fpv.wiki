@@ -34,5 +34,11 @@ At first we connect GPS module to FC correctly.
   
 For example, if you connect the GPS module TX to the FC RX2, you need to set the UART2 sensor input to GPS on the port tab of the betaflight configurator.  If it's wrong, GPS cannot be turned on.
 
+## 配線ミスが原因 - becauae of a wiring wrong
+### 現象 - Details
+例えばGPSモジュールのTXをFCのTX2に接続した場合、これは間違いでGPSはONにできません。初心者がしばしばやりがちな間違いです。  
+  
+For example, if you connect the TX of the GPS module to the TX2 of the FC, this is a mistake and GPS cannot be turned on.  This is a mistake that beginners often make.
+
 
 
