@@ -23,3 +23,16 @@ _この一連挙の動が起きた場合、モーターケーブルの3本中の
   
 _If this series of movements occurs, it is possible that one of the three motor cables is broken and the motor is not being supplied with sufficient power._
 
+# Betaflight configurator で GPS が有効にならない - GPS does not turn on in betaflight configurator
+
+先ずGPSモジュールを正しくFCに取り付ける必要があります。  
+At first we connect GPS module to FC correctly.  
+
+## ポート設定ミスが原因 - Because of port setting wrong
+### 現象 - Details
+例えばGPSモジュールのTXをFCのRX2に接続した場合、betaflight configurator のポートタブでUART2のセンサー入力をGPSにする必要があります。これを間違えるとGPSはONにできません。  
+  
+For example, if you connect the GPS module TX to the FC RX2, you need to set the UART2 sensor input to GPS on the port tab of the betaflight configurator.  If it's wrong, GPS cannot be turned on.
+
+
+
