@@ -4,7 +4,7 @@ BTFL 4.2.9
 ## Command:
 `resource`
 
-# DPUモード（ファームアップデート）へ切替 - change to DPU mode (firmware update)
+# DFUモード（ファームアップデート）へ切替 - change to DPU mode (firmware update)
 ## Firmware:
 BTFL 4.2.9  
 ## Command:
