@@ -60,7 +60,7 @@ If the image is alive without rebinding after crashing and lost, use the aircraf
 https://twitter.com/madxfpv/status/1425431817419591687?s=19
 
 # スロットルを入れるとクアッドがぶっ飛ぶ - quad dangerous spinning when throttle up
-アームは正常でスロットルを入れるとクアッドがあらぬ方向にぶっ飛ぶ場合はおそらくモーターマッピングが間違っています。
+アームは正常でスロットルを入れるとクアッドがあらぬ方向にぶっ飛ぶ場合はおそらくモーターマッピングが間違っています。Betaflight Configurator のCLI タブで設定しましょう
 
 `$ resource`  
 で今割当たってるアドレスを表示して  
@@ -69,9 +69,10 @@ https://twitter.com/madxfpv/status/1425431817419591687?s=19
 終わったら  
 `$ save`  
 こんなふうにです  
-`resource motor 1 A01`  
+`$ resource motor 1 A01`  
 
-If the arm is normal and the quad flies in the wrong direction when throttled, the motor mapping is probably wrong.
+If the arm is normal and the quad flies in the wrong direction when throttled, the motor mapping is probably wrong.  
+Let's set it in the CLI tab of Betaflight Configurator
 
 `$ resource`  
  Display the address you are currently assigning  
@@ -80,6 +81,6 @@ Assign new address
  when finished  
 `$ save`  
  Like this  
-`resource motor 1 A01`
+`$ resource motor 1 A01`
 
 
