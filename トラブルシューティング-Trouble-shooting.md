@@ -45,5 +45,17 @@ For example, if you connect the GPS module TX to the FC RX2, you need to set the
   
 For example, if you connect the TX of the GPS module to the TX2 of the FC, this is a mistake and GPS cannot be turned on.  This is a mistake that beginners often make.
 
+# バインドしない - Transmitter can not bind to reciever.
+## Frsky XM+
+マルチモジュールで使う場合、最近のはものによってはファームウェアをダウングレードする必要がある
+因みにファームウェアのアップデートは、OpenTXのTプロポと接続して行う
+https://dr006.blog.fc2.com/blog-entry-233.html
+For multi-module use, some recent firmware needs to be downgraded
+ By the way, the firmware is updated by connecting to the T radio of OpenTX.
+ https://dr006.blog.fc2.com/blog-entry-233.html
+
+
+
+
 
 
