@@ -62,25 +62,24 @@ https://twitter.com/madxfpv/status/1425431817419591687?s=19
 # スロットルを入れるとクアッドがぶっ飛ぶ - quad dangerous spinning when throttle up
 アームは正常でスロットルを入れるとクアッドがあらぬ方向にぶっ飛ぶ場合はおそらくモーターマッピングが間違っています。
 
-```$ resource```
+`$ resource`
 で今割当たってるアドレスを表示して
-```$ resource motor 番号 アドレス```
+`$ resource motor 番号 アドレス``
 で割り当て
 終わったら
-```$ save```
+`$ save`
 こんなふうにです
-```resource motor 1 A01```
-
+`resource motor 1 A01`
 
 If the arm is normal and the quad flies in the wrong direction when throttled, the motor mapping is probably wrong.
 
- `` `$ resource` ``
+ `$ resource`
  Display the address you are currently assigning
- `` `$ resource motor number address` ``
+ `$ resource motor number address`
  Assigned by
  when finished
- `` `$ save```
+ `$ save`
  Like this
- `` `resource motor 1 A01```
+ `resource motor 1 A01`
 
 
