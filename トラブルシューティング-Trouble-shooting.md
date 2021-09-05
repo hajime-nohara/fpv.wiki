@@ -83,4 +83,14 @@ Assign new address
  Like this  
 `$ resource motor 1 A01`
 
+# DJI ゴーグル用の OSD が取れない - Can't get ODS for DJI Goggles
+## FalcoX configurator version or FalcoX firmware version is old
+### version
+```
+# falcoX
+```
+FalcoXConfiguratorとFCのファームをアップデートしたらconfiguration -SERIAL-ProtocolのところにMSP（DJI OSD）って項目が表示されるかもしれません。
+If you update the FalcoX Configurator and FC farm, the item MSP (DJI OSD) maybe appeared in the configuration -SERIAL-Protocol.
+
+
 
