@@ -32,3 +32,7 @@ For example, 35v2200uf
  There is no problem if you ride in the 3000 class.
 
 https://twitter.com/gull_fpv/status/1431781204710211589?s=19
+
+# VTXの電源をプロポでOFFにする - turn VTX power to OFF via transmitter 
+## FoxeerF722v2 Pro version
+https://t.co/2BSGWQcaJD
