@@ -49,10 +49,15 @@ For example, if you connect the TX of the GPS module to the TX2 of the FC, this 
 ## Frsky XM+
 マルチモジュールで使う場合、最近のはものによってはファームウェアをダウングレードする必要がある
 因みにファームウェアのアップデートは、OpenTXのTプロポと接続して行う
-https://dr006.blog.fc2.com/blog-entry-233.html
 For multi-module use, some recent firmware needs to be downgraded
  By the way, the firmware is updated by connecting to the T radio of OpenTX.
  https://dr006.blog.fc2.com/blog-entry-233.html
+
+# 機体をロストした - lost quad
+## 捜索方法1
+墜落しロスト後、再バインドせず、映像は生きてる場合、ImmersionRC rapidFIREの機体サーチ機能を活用する
+If the image is alive without rebinding after crashing and lost, use the aircraft search function of ImmersionRC rapidFIRE
+https://twitter.com/madxfpv/status/1425431817419591687?s=19
 
 
 
