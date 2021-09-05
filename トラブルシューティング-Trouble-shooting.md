@@ -64,7 +64,7 @@ https://twitter.com/madxfpv/status/1425431817419591687?s=19
 
 `$ resource`  
 で今割当たってるアドレスを表示して  
-`$ resource motor 番号 アドレス``  
+`$ resource motor 番号 アドレス`  
 で割り当て  
 終わったら  
 `$ save`  
@@ -73,13 +73,13 @@ https://twitter.com/madxfpv/status/1425431817419591687?s=19
 
 If the arm is normal and the quad flies in the wrong direction when throttled, the motor mapping is probably wrong.
 
- `$ resource`  
+`$ resource`  
  Display the address you are currently assigning  
- `$ resource motor number address`  
- Assigned by  
+`$ resource motor number address`  
+Assign new address
  when finished  
- `$ save`
+`$ save`  
  Like this  
- `resource motor 1 A01`
+`resource motor 1 A01`
 
 
