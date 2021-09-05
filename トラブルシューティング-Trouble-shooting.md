@@ -23,6 +23,11 @@ _この一連挙の動が起きた場合、モーターケーブルの3本中の
   
 _If this series of movements occurs, it is possible that one of the three motor cables is broken and the motor is not being supplied with sufficient power._
 
+## ESC 故障が原因 - ESC broken
+モーターを手で回すと抵抗ありモーターワイヤーを外すと普通に回る
+There is resistance when turning the motor by hand. It turns normally when the motor wire is removed.
+
+
 # Betaflight configurator で GPS が有効にならない - GPS does not turn on in betaflight configurator
 
 先ずGPSモジュールを正しくFCに取り付ける必要があります。  
