@@ -89,8 +89,16 @@ Assign new address
 ```
 # falcoX
 ```
-FalcoXConfiguratorとFCのファームをアップデートしたらconfiguration -SERIAL-ProtocolのところにMSP（DJI OSD）って項目が表示されるかもしれません。
-If you update the FalcoX Configurator and FC farm, the item MSP (DJI OSD) maybe appeared in the configuration -SERIAL-Protocol.
+FalcoXConfiguratorとFCのファームをアップデートしたらconfiguration -SERIAL-ProtocolのところにMSP（DJI OSD）って項目が表示されるかもしれません。  
+If you update the FalcoX Configurator and FC farm, the item MSP (DJI OSD) maybe appeared in the configuration -SERIAL-Protocol
+
+# FCがジャイロを認識しない - FC does not recognize the gyro
+## BetaFlight firmware is incorrect
+ファームが違うとジャイロを認識しないです。
+一回書き換え必要があります。  
+It doesn't recognize the gyro if the farmware is incorrect.  
+It needs to be rewritten once.
+
 
 
 
