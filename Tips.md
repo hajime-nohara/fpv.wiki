@@ -5,10 +5,11 @@ VTX周波数で色が変わるようにする.
 5705…RED  
 5745…GREEN  
 5800…BLUE  
-https://youtu.be/e_mQHnxn32k  
+
 Make the led color change with the VTX frequency. 
 for example  
 5705… RED  
 5745… GREEN  
 5800… BLUE  
+https://youtu.be/e_mQHnxn32k  
 ![](https://pbs.twimg.com/media/E9ScdlgVEAM1SRF?format=jpg&name=small)
