@@ -1,6 +1,6 @@
 # VTXの周波数によってLEDの色を変える - Make the led color change with the VTX frequency
 
-VTX周波数で色が変わるようにする. 
+VTX周波数で色が変わるようにする  
 例えば. 
 5705…RED  
 5745…GREEN  
