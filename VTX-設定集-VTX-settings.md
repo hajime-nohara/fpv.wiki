@@ -1,1 +1,44 @@
-VTX 設定集 VTX settings
+# HAM Lock - motor dose not work
+## FC MAMBA F405 MK2 が原因 - Because of MAMBA F405 MK2 FC
+### version
+```
+# Betaflight / STM32F405 (S405) 4.2.9 Apr 27 2021 / 19:33:01 (e097f4ab7) MSP API: 1.43
+# config: manufacturer_id: DIAT, board_name: FURYF4OSD, version: acd41165, date: 2021-04-27T20:17:19Z
+```
+### 現象 - Details
+CLI タブで、`feature LED_STRIP` を実行して LED_STRIP を有効にするとモーター4が回らなくなる。LED_STRIP を無効にしましょう。Disabledにするコマンド: `feature -LED_STRIP`  
+This firmware version is something wrong, if you exec command `feature LED_STRIP` in CLI for enable LED_STRIP, motor4 will not work. Exec `feature -LED_STRIP` to disable LED_STRIP.
+
+## ケーブル断線が原因 - Because of disconnection
+### 現象 - Details
+- ESCの起動音はなる
+- スロットル入れると少し回って止まるを繰り返す
+- スロットルを入れていても完全に止まってESCの起動音がなる  
+  
+_この一連挙の動が起きた場合、モーターケーブルの3本中のいずれかが断線してモーターに十分な電力供給できていない可能性あります。_
+
+- ESC sounds boot signal
+- motor little move and stop again again
+- motor stop completely even if you throttle up  
+  
+_If this series of movements occurs, it is possible that one of the three motor cables is broken and the motor is not being supplied with sufficient power._
+
+# Betaflight configurator で GPS が有効にならない - GPS does not turn on in betaflight configurator
+
+先ずGPSモジュールを正しくFCに取り付ける必要があります。  
+At first we connect GPS module to FC correctly.  
+
+## ポート設定ミスが原因 - Because of port setting wrong
+### 現象 - Details
+例えばGPSモジュールのTXをFCのRX2に接続した場合、betaflight configurator のポートタブでUART2のセンサー入力をGPSにする必要があります。これを間違えるとGPSはONにできません。  
+  
+For example, if you connect the GPS module TX to the FC RX2, you need to set the UART2 sensor input to GPS on the port tab of the betaflight configurator.  If it's wrong, GPS cannot be turned on.
+
+## 配線ミスが原因 - becauae of a wiring wrong
+### 現象 - Details
+例えばGPSモジュールのTXをFCのTX2に接続した場合、これは間違いでGPSはONにできません。初心者がしばしばやりがちな間違いです。  
+  
+For example, if you connect the TX of the GPS module to the TX2 of the FC, this is a mistake and GPS cannot be turned on.  This is a mistake that beginners often make.
+
+
+
